@@ -1,3 +1,5 @@
 Hello Git!
 Today, I learned about the Staging Area.
 Today, I created my first Git commit.
+Today, I learned about git diff.
+Learning Git is becoming easier.
