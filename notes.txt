@@ -1,2 +1,0 @@
-Learning git rm.
-BTW This is my 8th day of learning Git.
