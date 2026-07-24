@@ -1,4 +1,5 @@
 Hello Git from main branch!
+Hello Git from feature branch!
 Today, I learned about the Staging Area.
 Today, I created my first Git commit.
 Today, I learned about git diff.
