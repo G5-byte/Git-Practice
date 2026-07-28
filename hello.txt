@@ -8,3 +8,4 @@ Today, I learned about restore staged and unstaged files.
 This line was added in feature-login branch.
 Today, I learned about git stash.
 Learning Git reset.
+Main branch was updated.
